@@ -1,6 +1,6 @@
-### CSS
+## CSS
 
-##### A
+#### Letter `A`
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `align-content`              | Sets the alignment of flexible container's items within the flex container.                   |
@@ -18,7 +18,7 @@
 | `animation-timing-function`  | Specifies the speed curve of the animation.                                                   |
 | `backdrop-filter`            | Applies graphical effects such as blurring or color shifting to the area behind an element.    |
 
-##### B
+#### Letter `B`
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `backdrop-filter`            | Applies graphical effects such as blurring or color shifting to the area behind an element.    |
@@ -69,7 +69,7 @@
 | `box-shadow`                 | Attaches one or more shadows to an element.                                                   |
 | `box-sizing`                 | Defines how the width and height of an element are calculated: should they include padding and borders, or not. |
 
-##### C
+#### Letter `C`
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `caption-side`               | Specifies the placement of a table caption.                                                   |
