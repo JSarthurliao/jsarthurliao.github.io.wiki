@@ -92,3 +92,129 @@
 | `counter-increment`          | Increases or decreases the value of one or more CSS counters.                                 |
 | `counter-reset`              | Creates or resets one or more CSS counters.                                                   |
 | `cursor`                     | Specifies the type of cursor to be displayed when pointing on an element.                     |
+
+#### Letter `D`
+| CSS Property                 | Description                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------|
+| `direction`                  | Specifies the text direction/writing direction.                                               |
+| `display`                    | Specifies the display behavior of an element.                                                 |
+
+#### Letter `E`
+| CSS Property                 | Description                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------|
+| `empty-cells`                | Specifies whether to display borders and background on empty cells in a table.                |
+
+#### Letter `F`
+| CSS Property                 | Description                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------|
+| `filter`                     | Defines effects (like blur and saturation) to an element (often used with images).            |
+| `flex`                       | A shorthand property for the flex-grow, flex-shrink, and flex-basis properties.               |
+| `flex-basis`                 | Specifies the initial length of a flexible item.                                              |
+| `flex-direction`             | Specifies the direction of the flexible items.                                                |
+| `flex-flow`                  | A shorthand property for the flex-direction and flex-wrap properties.                         |
+| `flex-grow`                  | Specifies how much the item will grow relative to the rest.                                   |
+| `flex-shrink`                | Specifies how much the item will shrink relative to the rest.                                 |
+| `flex-wrap`                  | Specifies whether the flexible items should wrap or not.                                      |
+| `float`                      | Specifies whether an element should float to the left, right, or not at all.                  |
+| `font`                       | A shorthand property for the font-style, font-variant, font-weight, font-size/line-height, and the font-family properties. |
+| `font-display`               | Defines how a font is displayed based on whether and when it is downloaded and ready to use.  |
+| `font-family`                | Specifies the font family for text.                                                           |
+| `font-feature-settings`      | Allows control over advanced typographic features in OpenType fonts.                          |
+| `font-kerning`               | Controls the usage of the kerning information (how letters are spaced).                       |
+| `font-language-override`     | Controls the usage of language-specific glyphs in a font.                                     |
+| `font-optical-sizing`        | Controls the use of optical size settings in a font.                                          |
+| `font-size`                  | Specifies the size of the font.                                                               |
+| `font-size-adjust`           | Preserves the readability of text by compensating for differences in font x-height.           |
+| `font-stretch`               | Selects a normal, condensed, or expanded face from a font.                                    |
+| `font-style`                 | Specifies the style of the font (e.g., normal, italic, oblique).                              |
+| `font-synthesis`             | Controls which missing font properties may be synthesized by the browser.                     |
+| `font-variant`               | Specifies whether or not a text should be displayed in a small-caps font.                     |
+| `font-variant-alternates`    | Controls the usage of alternate glyphs in a font.                                             |
+| `font-variant-caps`          | Controls the usage of variant glyphs for capital letters.                                     |
+| `font-variant-east-asian`    | Controls the usage of variant glyphs for East Asian scripts.                                  |
+| `font-variant-ligatures`     | Controls the usage of ligatures and contextual forms in a font.                               |
+| `font-variant-numeric`       | Controls the usage of variant glyphs for numeric forms.                                       |
+| `font-variant-position`      | Controls the usage of variant glyphs for subscript and superscript positions.                 |
+| `font-weight`                | Specifies the weight (boldness) of the font.                                                  |
+
+#### Letter `I`
+| CSS Property                 | Description                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------|
+| `image-rendering`            | Sets the scaling algorithm used to resize images.                                             |
+| `inline-size`                | Defines the horizontal or vertical size of an element's block depending on its writing mode.  |
+| `inset`                      | A shorthand property for `top`, `right`, `bottom`, and `left`.                                |
+| `isolation`                  | Defines whether an element must create a new stacking context.                                |
+
+#### Letter `J`
+| CSS Property                 | Description                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------|
+| `justify-content`            | Aligns the flexible container's items when the items do not use all available space.          |
+| `justify-items`              | Defines the default `justify-self` for all items in the grid container.                       |
+| `justify-self`               | Aligns a grid item inside a grid cell along the row axis.                                     |
+
+#### Letter `K`
+| CSS Property                 | Description                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------|
+| `keyframes`                  | Specifies the keyframes for an animation. Used with `@keyframes` rule to define animation sequences. |
+
+#### Letter `L`
+| CSS Property                 | Description                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------|
+| `left`                       | Sets the left position of a positioned element.                                               |
+| `letter-spacing`             | Sets the spacing between characters.                                                          |
+| `line-break`                 | Specifies how/if to break lines.                                                              |
+| `line-height`                | Sets the line height.                                                                         |
+| `list-style`                 | A shorthand property for setting all the list-style properties.                               |
+| `list-style-image`           | Specifies an image as the list-item marker.                                                   |
+| `list-style-position`        | Specifies the position of the list-item marker.                                               |
+| `list-style-type`            | Specifies the type of list-item marker.                                                       |
+
+#### Letter `M`
+| CSS Property                 | Description                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------|
+| `margin`                     | A shorthand property for the margin properties.                                               |
+| `margin-block`               | A shorthand property for `margin-block-start` and `margin-block-end`.                         |
+| `margin-block-end`           | Sets the margin at the end of the block.                                                      |
+| `margin-block-start`         | Sets the margin at the start of the block.                                                    |
+| `margin-bottom`              | Sets the bottom margin of an element.                                                         |
+| `margin-inline`              | A shorthand property for `margin-inline-start` and `margin-inline-end`.                       |
+| `margin-inline-end`          | Sets the margin at the end of the inline.                                                     |
+| `margin-inline-start`        | Sets the margin at the start of the inline.                                                   |
+| `margin-left`                | Sets the left margin of an element.                                                           |
+| `margin-right`               | Sets the right margin of an element.                                                          |
+| `margin-top`                 | Sets the top margin of an element.                                                            |
+| `mask`                       | A shorthand property for mask-image, mask-mode, mask-repeat, mask-position, and mask-size.    |
+| `mask-clip`                  | Defines the painted area of the mask.                                                         |
+| `mask-composite`             | Specifies the compositing operation used on the current mask layer with the previous mask layer.|
+| `mask-image`                 | Sets the image to be used as a mask layer for an element.                                     |
+| `mask-mode`                  | Specifies whether to use the luminance or alpha values of the mask image as the mask.         |
+| `mask-origin`                | Sets the origin of a mask layer.                                                              |
+| `mask-position`              | Sets the position of the mask image.                                                          |
+| `mask-repeat`                | Sets how the mask image is repeated.                                                          |
+| `mask-size`                  | Sets the size of the mask image.                                                              |
+| `max-height`                 | Sets the maximum height of an element.                                                        |
+| `max-inline-size`            | Sets the maximum horizontal or vertical size of an element's block depending on its writing mode.|
+| `max-width`                  | Sets the maximum width of an element.                                                         |
+| `min-height`                 | Sets the minimum height of an element.                                                        |
+| `min-inline-size`            | Sets the minimum horizontal or vertical size of an element's block depending on its writing mode.|
+| `min-width`                  | Sets the minimum width of an element.                                                         |
+| `mix-blend-mode`             | Specifies how an element's content should blend with the content of the element's background. |
+
+#### Letter `O`
+| CSS Property                 | Description                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------|
+| `object-fit`                 | Specifies how the content of a replaced element should be resized to fit its container.       |
+| `object-position`            | Specifies the alignment of the replaced element inside its box.                               |
+| `opacity`                    | Sets the opacity level of an element.                                                         |
+| `order`                      | Sets the order of the flexible items.                                                         |
+| `orphans`                    | Sets the minimum number of lines in a block container that must be left at the bottom of the page.|
+| `outline`                    | A shorthand property for setting all the outline properties.                                  |
+| `outline-color`              | Sets the color of an outline.                                                                 |
+| `outline-offset`             | Offsets an outline and draws it beyond the border edge.                                       |
+| `outline-style`              | Sets the style of an outline.                                                                 |
+| `outline-width`              | Sets the width of an outline.                                                                 |
+| `overflow`                   | Specifies what happens if content overflows an element's box.                                 |
+| `overflow-anchor`            | Prevents scrollable overflow adjustments when changing the layout.                            |
+| `overflow-wrap`              | Specifies whether or not the browser should insert line breaks within words to prevent overflow.|
+| `overflow-x`                 | Specifies what happens if content overflows the left and right edges of an element's box.     |
+| `overflow-y`                 | Specifies what happens if content overflows the top and bottom edges of an element's box.     |
