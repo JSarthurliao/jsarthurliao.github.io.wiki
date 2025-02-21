@@ -68,3 +68,27 @@
 | `bottom`                     | Sets the bottom position of a positioned element.                                             |
 | `box-shadow`                 | Attaches one or more shadows to an element.                                                   |
 | `box-sizing`                 | Defines how the width and height of an element are calculated: should they include padding and borders, or not. |
+
+##### C
+| CSS Property                 | Description                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------|
+| `caption-side`               | Specifies the placement of a table caption.                                                   |
+| `caret-color`                | Sets the color of the insertion caret (cursor).                                               |
+| `clear`                      | Specifies on which sides of an element floating elements are not allowed to float.            |
+| `clip`                       | Clips an absolutely positioned element.                                                      |
+| `clip-path`                  | Clips an element to a basic shape or to an SVG source.                                        |
+| `color`                      | Sets the color of text.                                                                       |
+| `column-count`               | Specifies the number of columns an element should be divided into.                            |
+| `column-fill`                | Specifies how to fill columns, balanced or not.                                               |
+| `column-gap`                 | Specifies the gap between columns.                                                            |
+| `column-rule`                | A shorthand property for setting all the column-rule properties.                              |
+| `column-rule-color`          | Sets the color of the rule between columns.                                                   |
+| `column-rule-style`          | Sets the style of the rule between columns.                                                   |
+| `column-rule-width`          | Sets the width of the rule between columns.                                                   |
+| `column-span`                | Specifies how many columns an element should span across.                                     |
+| `column-width`               | Specifies the width of the columns.                                                           |
+| `columns`                    | A shorthand property for setting column-width and column-count properties.                    |
+| `content`                    | Inserts generated content.                                                                    |
+| `counter-increment`          | Increases or decreases the value of one or more CSS counters.                                 |
+| `counter-reset`              | Creates or resets one or more CSS counters.                                                   |
+| `cursor`                     | Specifies the type of cursor to be displayed when pointing on an element.                     |
