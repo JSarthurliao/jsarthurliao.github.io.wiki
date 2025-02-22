@@ -5,7 +5,7 @@
 ___
 ### Letter `A`
 <details>
-<summary>more</summary>
+<summary>expand</summary>
 
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
 | CSS Property                 | Description                                                                                   |
@@ -23,10 +23,12 @@ ___
 | `animation-name`             | Specifies the name of the `@keyframes` animation.                                             |
 | `animation-play-state`       | Specifies whether the animation is running or paused.                                         |
 | `animation-timing-function`  | Specifies the speed curve of the animation.                                                   |
-  </li></ul>
 </details>
 
 ### Letter `B`
+<details>
+<summary>expand</summary>
+
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
@@ -77,8 +79,12 @@ ___
 | `bottom`                     | Sets the bottom position of a positioned element.                                             |
 | `box-shadow`                 | Attaches one or more shadows to an element.                                                   |
 | `box-sizing`                 | Defines how the width and height of an element are calculated: should they include padding and borders, or not. |
+</details>
 
 ### Letter `C`
+<details>
+<summary>expand</summary>
+
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
@@ -102,21 +108,33 @@ ___
 | `counter-increment`          | Increases or decreases the value of one or more CSS counters.                                 |
 | `counter-reset`              | Creates or resets one or more CSS counters.                                                   |
 | `cursor`                     | Specifies the type of cursor to be displayed when pointing on an element.                     |
+</details>
 
 ### Letter `D`
+<details>
+<summary>expand</summary>
+
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `direction`                  | Specifies the text direction/writing direction.                                               |
 | `display`                    | Specifies the display behavior of an element.                                                 |
+</details>
 
 ### Letter `E`
+<details>
+<summary>expand</summary>
+
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `empty-cells`                | Specifies whether to display borders and background on empty cells in a table.                |
+</details>
 
 ### Letter `F`
+<details>
+<summary>expand</summary>
+
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
@@ -149,8 +167,12 @@ ___
 | `font-variant-numeric`       | Controls the usage of variant glyphs for numeric forms.                                       |
 | `font-variant-position`      | Controls the usage of variant glyphs for subscript and superscript positions.                 |
 | `font-weight`                | Specifies the weight (boldness) of the font.                                                  |
+</details>
 
 ### Letter `G`
+<details>
+<summary>expand</summary>
+
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
@@ -173,15 +195,23 @@ ___
 | `grid-template-areas`        | Specifies named grid areas.                                                                   |
 | `grid-template-columns`      | Specifies the columns in a grid layout.                                                       |
 | `grid-template-rows`         | Specifies the rows in a grid layout.                                                          |
+</details>
 
 ### Letter `H`
+<details>
+<summary>expand</summary>
+
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `height`                     | Sets the height of an element.                                                                |
 | `hyphens`                    | Sets how to split words to improve the layout of paragraphs.                                  |
+</details>
 
 ### Letter `I`
+<details>
+<summary>expand</summary>
+
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
@@ -189,22 +219,34 @@ ___
 | `inline-size`                | Defines the horizontal or vertical size of an element's block depending on its writing mode.  |
 | `inset`                      | A shorthand property for `top`, `right`, `bottom`, and `left`.                                |
 | `isolation`                  | Defines whether an element must create a new stacking context.                                |
+</details>
 
 ### Letter `J`
+<details>
+<summary>expand</summary>
+
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `justify-content`            | Aligns the flexible container's items when the items do not use all available space.          |
 | `justify-items`              | Defines the default `justify-self` for all items in the grid container.                       |
 | `justify-self`               | Aligns a grid item inside a grid cell along the row axis.                                     |
+</details>
 
 ### Letter `K`
+<details>
+<summary>expand</summary>
+
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `keyframes`                  | Specifies the keyframes for an animation. Used with `@keyframes` rule to define animation sequences. |
+</details>
 
 ### Letter `L`
+<details>
+<summary>expand</summary>
+
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
@@ -216,8 +258,12 @@ ___
 | `list-style-image`           | Specifies an image as the list-item marker.                                                   |
 | `list-style-position`        | Specifies the position of the list-item marker.                                               |
 | `list-style-type`            | Specifies the type of list-item marker.                                                       |
+</details>
 
 ### Letter `M`
+<details>
+<summary>expand</summary>
+
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
@@ -248,12 +294,20 @@ ___
 | `min-inline-size`            | Sets the minimum horizontal or vertical size of an element's block depending on its writing mode.|
 | `min-width`                  | Sets the minimum width of an element.                                                         |
 | `mix-blend-mode`             | Specifies how an element's content should blend with the content of the element's background. |
+</details>
 
 ### Letter `N`
+<details>
+<summary>expand</summary>
+
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)  
 Not existed
+</details>
 
 ### Letter `O`
+<details>
+<summary>expand</summary>
+
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
@@ -272,8 +326,12 @@ Not existed
 | `overflow-wrap`              | Specifies whether or not the browser should insert line breaks within words to prevent overflow.|
 | `overflow-x`                 | Specifies what happens if content overflows the left and right edges of an element's box.     |
 | `overflow-y`                 | Specifies what happens if content overflows the top and bottom edges of an element's box.     |
+</details>
 
 ### Letter `P`
+<details>
+<summary>expand</summary>
+
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
@@ -299,9 +357,14 @@ Not existed
 | `pointer-events`             | Specifies under what circumstances (if any) a particular graphic element can become the target of pointer events. |
 | `position`                   | Specifies the type of positioning method used for an element (static, relative, absolute, fixed, or sticky). |
 | `quotes`                     | Sets the type of quotation marks for embedded quotations.                                     |
+</details>
 
 ### Letter `Q`
+<details>
+<summary>expand</summary>
+
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `quotes`                     | Sets the type of quotation marks for embedded quotations.                                     |
+</details>
