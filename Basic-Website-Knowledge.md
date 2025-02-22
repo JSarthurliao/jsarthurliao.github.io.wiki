@@ -4,6 +4,9 @@
 ###### [**A**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-a>) • [**B**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-b>) • [**C**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-c>) • [**D**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-d>) • [**E**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-e>) • [**F**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-f>) • [**G**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-g>) • [**H**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-h>) • [**I**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-i>) • [**J**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-j>) • [**K**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-k>) • [**L**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-l>) • [**M**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-m>) • [**N**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-n>) • [**O**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-o>) • [**P**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-p>) • [**Q**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-q>) • [**R**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-r>) • [**S**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-s>) • [**T**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-t>) • [**U**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-u>) • [**V**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-v>) • [**W**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-w>) • [**X**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-x>) • [**Y**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-y>) • [**Z**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-z>)
 ___
 ### Letter `A`
+<details>
+<summary>more</summary>
+
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
@@ -20,7 +23,8 @@ ___
 | `animation-name`             | Specifies the name of the `@keyframes` animation.                                             |
 | `animation-play-state`       | Specifies whether the animation is running or paused.                                         |
 | `animation-timing-function`  | Specifies the speed curve of the animation.                                                   |
-| `backdrop-filter`            | Applies graphical effects such as blurring or color shifting to the area behind an element.    |
+  </li></ul>
+</details>
 
 ### Letter `B`
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
