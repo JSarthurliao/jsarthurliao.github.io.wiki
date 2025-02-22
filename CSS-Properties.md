@@ -4,8 +4,8 @@
 [**A**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-a>) • [**B**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-b>) • [**C**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-c>) • [**D**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-d>) • [**E**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-e>) • [**F**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-f>) • [**G**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-g>) • [**H**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-h>) • [**I**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-i>) • [**J**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-j>) • [**K**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-k>) • [**L**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-l>) • [**M**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-m>) • [**N**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-n>) • [**O**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-o>) • [**P**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-p>) • [**Q**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-q>) • [**R**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-r>) • [**S**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-s>) • [**T**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-t>) • [**U**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-u>) • [**V**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-v>) • [**W**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-w>) • [**X**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-x>) • [**Y**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-y>) • [**Z**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#letter-z>)
 ___
 ### Letter `A`
-<details>
-<summary>expand</summary>
+<details open>
+<summary>expand/collpase</summary>
 
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
 | CSS Property                 | Description                                                                                   |
@@ -26,8 +26,8 @@ ___
 </details>
 
 ### Letter `B`
-<details>
-<summary>expand</summary>
+<details open>
+<summary>expand/collpase</summary>
 
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
 | CSS Property                 | Description                                                                                   |
@@ -82,8 +82,8 @@ ___
 </details>
 
 ### Letter `C`
-<details>
-<summary>expand</summary>
+<details open>
+<summary>expand/collpase</summary>
 
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
 | CSS Property                 | Description                                                                                   |
@@ -111,8 +111,8 @@ ___
 </details>
 
 ### Letter `D`
-<details>
-<summary>expand</summary>
+<details open>
+<summary>expand/collpase</summary>
 
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
 | CSS Property                 | Description                                                                                   |
@@ -122,8 +122,8 @@ ___
 </details>
 
 ### Letter `E`
-<details>
-<summary>expand</summary>
+<details open>
+<summary>expand/collpase</summary>
 
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
 | CSS Property                 | Description                                                                                   |
@@ -132,8 +132,8 @@ ___
 </details>
 
 ### Letter `F`
-<details>
-<summary>expand</summary>
+<details open>
+<summary>expand/collpase</summary>
 
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
 | CSS Property                 | Description                                                                                   |
@@ -170,8 +170,8 @@ ___
 </details>
 
 ### Letter `G`
-<details>
-<summary>expand</summary>
+<details open>
+<summary>expand/collpase</summary>
 
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
 | CSS Property                 | Description                                                                                   |
@@ -198,8 +198,8 @@ ___
 </details>
 
 ### Letter `H`
-<details>
-<summary>expand</summary>
+<details open>
+<summary>expand/collpase</summary>
 
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
 | CSS Property                 | Description                                                                                   |
@@ -209,8 +209,8 @@ ___
 </details>
 
 ### Letter `I`
-<details>
-<summary>expand</summary>
+<details open>
+<summary>expand/collpase</summary>
 
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
 | CSS Property                 | Description                                                                                   |
@@ -222,8 +222,8 @@ ___
 </details>
 
 ### Letter `J`
-<details>
-<summary>expand</summary>
+<details open>
+<summary>expand/collpase</summary>
 
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
 | CSS Property                 | Description                                                                                   |
@@ -234,8 +234,8 @@ ___
 </details>
 
 ### Letter `K`
-<details>
-<summary>expand</summary>
+<details open>
+<summary>expand/collpase</summary>
 
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
 | CSS Property                 | Description                                                                                   |
@@ -244,8 +244,8 @@ ___
 </details>
 
 ### Letter `L`
-<details>
-<summary>expand</summary>
+<details open>
+<summary>expand/collpase</summary>
 
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
 | CSS Property                 | Description                                                                                   |
@@ -261,8 +261,8 @@ ___
 </details>
 
 ### Letter `M`
-<details>
-<summary>expand</summary>
+<details open>
+<summary>expand/collpase</summary>
 
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
 | CSS Property                 | Description                                                                                   |
@@ -297,16 +297,16 @@ ___
 </details>
 
 ### Letter `N`
-<details>
-<summary>expand</summary>
+<details open>
+<summary>expand/collpase</summary>
 
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)  
 Not existed
 </details>
 
 ### Letter `O`
-<details>
-<summary>expand</summary>
+<details open>
+<summary>expand/collpase</summary>
 
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
 | CSS Property                 | Description                                                                                   |
@@ -329,8 +329,8 @@ Not existed
 </details>
 
 ### Letter `P`
-<details>
-<summary>expand</summary>
+<details open>
+<summary>expand/collpase</summary>
 
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
 | CSS Property                 | Description                                                                                   |
@@ -360,8 +360,8 @@ Not existed
 </details>
 
 ### Letter `Q`
-<details>
-<summary>expand</summary>
+<details open>
+<summary>expand/collpase</summary>
 
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
 | CSS Property                 | Description                                                                                   |
