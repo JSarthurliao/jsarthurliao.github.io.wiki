@@ -271,6 +271,30 @@ Not existed
 
 ### Letter `P`
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
+| CSS Property                 | Description                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------|
+| `padding`                    | A shorthand property for all the padding properties.                                          |
+| `padding-block`              | A shorthand property for `padding-block-start` and `padding-block-end`.                       |
+| `padding-block-end`          | Sets the padding at the end of the block.                                                     |
+| `padding-block-start`        | Sets the padding at the start of the block.                                                   |
+| `padding-bottom`             | Sets the bottom padding of an element.                                                        |
+| `padding-inline`             | A shorthand property for `padding-inline-start` and `padding-inline-end`.                     |
+| `padding-inline-end`         | Sets the padding at the end of the inline.                                                    |
+| `padding-inline-start`       | Sets the padding at the start of the inline.                                                  |
+| `padding-left`               | Sets the left padding of an element.                                                          |
+| `padding-right`              | Sets the right padding of an element.                                                         |
+| `padding-top`                | Sets the top padding of an element.                                                           |
+| `page-break-after`           | Sets the page-break behavior after an element.                                                |
+| `page-break-before`          | Sets the page-break behavior before an element.                                               |
+| `page-break-inside`          | Sets the page-break behavior inside an element.                                               |
+| `perspective`                | Specifies the perspective from which an element is viewed.                                    |
+| `perspective-origin`         | Specifies the bottom position of 3D elements.                                                 |
+| `place-content`              | A shorthand property for `align-content` and `justify-content`.                               |
+| `place-items`                | A shorthand property for `align-items` and `justify-items`.                                   |
+| `place-self`                 | A shorthand property for `align-self` and `justify-self`.                                     |
+| `pointer-events`             | Specifies under what circumstances (if any) a particular graphic element can become the target of pointer events. |
+| `position`                   | Specifies the type of positioning method used for an element (static, relative, absolute, fixed, or sticky). |
+| `quotes`                     | Sets the type of quotation marks for embedded quotations.                                     |
 
 ### Letter `Q`
 [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
