@@ -1,7 +1,7 @@
 # CSS
 
 ### Site Map
-###### [**A**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-a>) • [**B**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-b>) • [**C**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-c>) • [**D**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-d>) • [**E**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-e>) • [**F**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-f>) • [**G**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-g>) • [**H**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-h>) • [**I**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-i>)
+###### [**A**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-a>) • [**B**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-b>) • [**C**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-c>) • [**D**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-d>) • [**E**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-e>) • [**F**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-f>) • [**G**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-g>) • [**H**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-h>) • [**I**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-i>) • [**J**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-j>) • [**K**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-k>) • [**L**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-l>) • [**M**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-m>) • [**N**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-n>) • [**O**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-o>) • [**P**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-p>) • [**Q**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-q>) • [**R**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-r>) • [**S**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-s>) • [**T**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-t>) • [**U**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-u>) • [**V**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-v>) • [**W**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-w>) • [**X**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-x>) • [**Y**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-y>) • [**Z**](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#letter-z>)
 ___
 ### Letter `A`
 ###### [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
@@ -145,6 +145,37 @@ ___
 | `font-variant-numeric`       | Controls the usage of variant glyphs for numeric forms.                                       |
 | `font-variant-position`      | Controls the usage of variant glyphs for subscript and superscript positions.                 |
 | `font-weight`                | Specifies the weight (boldness) of the font.                                                  |
+
+### Letter `G`
+###### [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
+| CSS Property                 | Description                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------|
+| `gap`                        | A shorthand property for `row-gap` and `column-gap`.                                          |
+| `grid`                       | A shorthand property for all the grid properties.                                             |
+| `grid-area`                  | Either specifies a grid item’s size and location within the grid or assigns a name to a grid item. |
+| `grid-auto-columns`          | Specifies the size of an implicitly-created grid column.                                      |
+| `grid-auto-flow`             | Controls how the auto-placement algorithm works.                                              |
+| `grid-auto-rows`             | Specifies the size of an implicitly-created grid row.                                         |
+| `grid-column`                | A shorthand property for `grid-column-start` and `grid-column-end`.                           |
+| `grid-column-end`            | Specifies where to end the grid item.                                                         |
+| `grid-column-gap`            | Specifies the gap between columns. (See also `column-gap`.)                                   |
+| `grid-column-start`          | Specifies where to start the grid item.                                                       |
+| `grid-gap`                   | A shorthand property for `grid-row-gap` and `grid-column-gap`. (See also `gap`.)              |
+| `grid-row`                   | A shorthand property for `grid-row-start` and `grid-row-end`.                                 |
+| `grid-row-end`               | Specifies where to end the grid item.                                                         |
+| `grid-row-gap`               | Specifies the gap between rows. (See also `row-gap`.)                                         |
+| `grid-row-start`             | Specifies where to start the grid item.                                                       |
+| `grid-template`              | A shorthand property for `grid-template-rows`, `grid-template-columns`, and `grid-template-areas`. |
+| `grid-template-areas`        | Specifies named grid areas.                                                                   |
+| `grid-template-columns`      | Specifies the columns in a grid layout.                                                       |
+| `grid-template-rows`         | Specifies the rows in a grid layout.                                                          |
+
+### Letter `H`
+###### [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
+| CSS Property                 | Description                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------|
+| `height`                     | Sets the height of an element.                                                                |
+| `hyphens`                    | Sets how to split words to improve the layout of paragraphs.                                  |
 
 ### Letter `I`
 ###### [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
