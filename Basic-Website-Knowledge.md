@@ -264,3 +264,12 @@ ___
 | `overflow-wrap`              | Specifies whether or not the browser should insert line breaks within words to prevent overflow.|
 | `overflow-x`                 | Specifies what happens if content overflows the left and right edges of an element's box.     |
 | `overflow-y`                 | Specifies what happens if content overflows the top and bottom edges of an element's box.     |
+
+### Letter `P`
+###### [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
+
+### Letter `Q`
+###### [Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/Basic-Website-Knowledge#site-map>)
+| CSS Property                 | Description                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------|
+| `quotes`                     | Sets the type of quotation marks for embedded quotations.                                     |
