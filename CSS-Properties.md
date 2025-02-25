@@ -368,3 +368,90 @@ Not existed
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `quotes`                     | Sets the type of quotation marks for embedded quotations.                                     |
 </details>
+
+### Letter `R`
+<details open>
+<summary>expand/collapse</summary>
+
+| CSS Property                 | Description                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------|
+| `right`                      | Sets the right position of a positioned element.                                              |
+| `rotate`                     | Rotates an element around a fixed point.                                                      |
+| `row-gap`                    | Specifies the gap between grid rows. (See also `gap`.)                                        |
+| `ruby-align`                 | Controls the text alignment of ruby text and ruby base.                                       |
+| `ruby-position`              | Controls the position of ruby text.                                                           |
+</details>
+
+### Letter `S`
+<details open>
+<summary>expand/collapse</summary>
+
+| CSS Property                 | Description                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------|
+| `scroll-behavior`            | Specifies the scrolling behavior for a scrolling box when the user navigates.                 |
+| `scroll-margin`              | A shorthand property for all the `scroll-margin-*` properties.                                |
+| `scroll-margin-block`        | A shorthand property for `scroll-margin-block-start` and `scroll-margin-block-end`.           |
+| `scroll-margin-block-end`    | Sets the margin at the end of a scroll container's block.                                     |
+| `scroll-margin-block-start`  | Sets the margin at the start of a scroll container's block.                                   |
+| `scroll-margin-bottom`       | Sets the margin at the bottom of a scroll container.                                          |
+| `scroll-margin-inline`       | A shorthand property for `scroll-margin-inline-start` and `scroll-margin-inline-end`.         |
+| `scroll-margin-inline-end`   | Sets the margin at the end of a scroll container's inline.                                    |
+| `scroll-margin-inline-start` | Sets the margin at the start of a scroll container's inline.                                  |
+| `scroll-margin-left`         | Sets the margin on the left side of a scroll container.                                       |
+| `scroll-margin-right`        | Sets the margin on the right side of a scroll container.                                      |
+| `scroll-margin-top`          | Sets the margin on the top side of a scroll container.                                        |
+| `scroll-padding`             | A shorthand property for all the `scroll-padding-*` properties.                               |
+| `scroll-padding-block`       | A shorthand property for `scroll-padding-block-start` and `scroll-padding-block-end`.         |
+| `scroll-padding-block-end`   | Sets the padding at the end of a scroll container's block.                                    |
+| `scroll-padding-block-start` | Sets the padding at the start of a scroll container's block.                                  |
+| `scroll-padding-bottom`      | Sets the padding at the bottom of a scroll container.                                         |
+| `scroll-padding-inline`      | A shorthand property for `scroll-padding-inline-start` and `scroll-padding-inline-end`.       |
+| `scroll-padding-inline-end`  | Sets the padding at the end of a scroll container's inline.                                   |
+| `scroll-padding-inline-start`| Sets the padding at the start of a scroll container's inline.                                 |
+| `scroll-padding-left`        | Sets the padding on the left side of a scroll container.                                      |
+| `scroll-padding-right`       | Sets the padding on the right side of a scroll container.                                     |
+| `scroll-padding-top`         | Sets the padding on the top side of a scroll container.                                       |
+| `scroll-snap-align`          | Specifies the scroll snap alignment of an element within a scroll container.                  |
+| `scroll-snap-stop`           | Specifies whether the scroll-snap points force the scroll container to stop scrolling.        |
+| `scroll-snap-type`           | Specifies the scroll snap type for a scroll container.                                        |
+| `shape-image-threshold`      | Defines a threshold for the alpha channel of an image to be used as a shape's outline.        |
+| `shape-margin`               | Specifies the margin around a shape outside the shape-outside area.                           |
+| `shape-outside`              | Defines the shape around which inline content should wrap.                                    |
+</details>
+
+### Letter `T`
+<details open>
+<summary>expand/collapse</summary>
+
+| CSS Property                 | Description                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------|
+| `table-layout`               | Specifies the layout algorithm to be used for the table.                                      |
+| `text-align`                 | Specifies the horizontal alignment of inline content.                                         |
+| `text-align-last`            | Specifies how the last line of a block or a line right before a forced line break is aligned. |
+| `text-combine-upright`       | Specifies the combination of multiple characters into a single horizontal or vertical character.|
+| `text-decoration`            | A shorthand property for all the `text-decoration-*` properties.                              |
+| `text-decoration-color`      | Specifies the color of the text decoration.                                                   |
+| `text-decoration-line`       | Specifies the type of text decoration (like underline or overline).                           |
+| `text-decoration-style`      | Specifies the style of the text decoration (like solid or wavy).                              |
+| `text-emphasis`              | A shorthand property for setting text emphasis styling.                                       |
+| `text-emphasis-color`        | Specifies the color of the text emphasis mark.                                                |
+| `text-emphasis-position`     | Specifies the position of the text emphasis mark.                                             |
+| `text-emphasis-style`        | Specifies the style of the text emphasis mark.                                                |
+| `text-indent`                | Specifies the indentation of the first line of a block of text.                               |
+| `text-justify`               | Specifies the justification method to be used when aligning text.                             |
+| `text-orientation`           | Defines the orientation of the text in a block container.                                     |
+| `text-overflow`              | Specifies how overflowed content that is not displayed is signaled to the user.               |
+| `text-rendering`             | Provides hints to the browser about what aspects of an element's text rendering should be emphasized. |
+| `text-shadow`                | Adds shadow to text.                                                                          |
+| `text-transform`             | Controls the capitalization of text.                                                          |
+| `top`                        | Specifies the top position of a positioned element.                                           |
+| `transform`                  | Applies a 2D or 3D transformation to an element.                                              |
+| `transform-origin`           | Defines the origin for transformations.                                                       |
+| `transform-style`            | Specifies how nested elements are rendered in 3D space.                                       |
+| `transition`                 | A shorthand property for all the `transition-*` properties.                                   |
+| `transition-delay`           | Specifies when the transition effect will start.                                              |
+| `transition-duration`        | Specifies how many seconds or milliseconds a transition effect takes to complete.             |
+| `transition-property`        | Specifies the name of the CSS property the transition effect is for.                          |
+| `transition-timing-function` | Specifies the speed curve of the transition effect.                                           |
+| `translate`                  | Specifies the translation of an element in the 2D space.                                      |
+</details>
