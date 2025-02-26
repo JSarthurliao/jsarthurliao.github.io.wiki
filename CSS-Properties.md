@@ -458,3 +458,24 @@ Not existed
 | `transition-timing-function` | Specifies the speed curve of the transition effect.                                           |
 | `translate`                  | Specifies the translation of an element in the 2D space.                                      |
 </details>
+
+### Letter `U`
+<details open>
+<summary>expand/collapse</sunmary>
+
+[Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
+| CSS Property                 | Description                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------|
+| `unicode-bidi`               | Used with the `direction` property to set or return whether the text should be overridden to support multiple languages in the same document.|
+| `user-select`                | Specifies whether the text of an element can be selected.                                     |
+</details>
+
+### Letter `V`
+<details open>
+<summary>expand/collapse</summary>
+
+| CSS Property                 | Description                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------|
+| `vertical-align`             | Sets the vertical alignment of an inline or table-cell element.                               |
+| `visibility`                 | Specifies whether an element is visible or not.                                               |
+</details>
