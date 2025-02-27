@@ -474,8 +474,52 @@ Not existed
 <details open>
 <summary>expand/collapse</summary>
 
+[Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `vertical-align`             | Sets the vertical alignment of an inline or table-cell element.                               |
 | `visibility`                 | Specifies whether an element is visible or not.                                               |
+</details>
+
+
+### Letter `W`
+<details open>
+<summary>expand/collapse</summary>
+
+[Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
+| CSS Property                 | Description                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------|
+| `white-space`                | Controls how white space inside an element is handled.                                        |
+| `widows`                     | Sets the minimum number of lines of a paragraph that must be left at the top of a page.       |
+| `width`                      | Sets the width of an element.                                                                 |
+| `will-change`                | Provides a hint to the browser about which properties of an element will change, allowing for optimization. |
+| `word-break`                 | Specifies how words should break when reaching the end of a line.                             |
+| `word-spacing`               | Sets the spacing between words.                                                               |
+| `writing-mode`               | Defines whether lines of text are laid out horizontally or vertically and the direction in which blocks progress. |
+</details>
+
+### Letter `X`
+<details open>
+<summary>expand/collapse</summary>
+
+[Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
+Not existed
+</details>
+
+### Letter `Y`
+<details open>
+<summary>expand/collapse</summary>
+
+[Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
+Not existed
+</details>
+
+### Letter `Z`
+<details open>
+<summary>expand/collapse</summary>
+
+[Back to Site Map](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#site-map>)
+| Property  | Description                                |
+|-----------|--------------------------------------------|
+| `z-index` | Specifies the stack order of an element.   |
 </details>
