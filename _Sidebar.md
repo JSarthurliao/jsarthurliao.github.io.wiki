@@ -1,3 +1,6 @@
+### Home Page
+    |[**Home**](<https://github.com/JSarthurliao/jsarthurliao.github.io/wiki>)|
+    |:-----:|
 ### Getting Start
 ___
 - Understanding basic website structures
