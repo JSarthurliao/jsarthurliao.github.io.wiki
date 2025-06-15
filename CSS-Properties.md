@@ -1,4 +1,4 @@
-|[<img width="25px" src="https://github.com/user-attachments/assets/d86d0b4d-bd39-4006-af42-781af66577f6">](<https://github.com/JSarthurliao/jsarthurliao.github.io/wiki>)|
+|[<img width="25px" src="https://github.com/user-attachments/assets/d9fb6232-91d2-4ccd-bb43-34abd2a59702">](<https://github.com/JSarthurliao/jsarthurliao.github.io/wiki>)|
 |:-----:|
 # CSS Properties
 #### Index
