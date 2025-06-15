@@ -8,7 +8,7 @@ ___
 <details open>
 <summary>expand/collpase</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `align-content`              | Sets the alignment of flexible container's items within the flex container.                   |
@@ -30,7 +30,7 @@ ___
 <details open>
 <summary>expand/collpase</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `backdrop-filter`            | Applies graphical effects such as blurring or color shifting to the area behind an element.    |
@@ -86,7 +86,7 @@ ___
 <details open>
 <summary>expand/collpase</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `caption-side`               | Specifies the placement of a table caption.                                                   |
@@ -115,7 +115,7 @@ ___
 <details open>
 <summary>expand/collpase</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `direction`                  | Specifies the text direction/writing direction.                                               |
@@ -126,7 +126,7 @@ ___
 <details open>
 <summary>expand/collpase</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `empty-cells`                | Specifies whether to display borders and background on empty cells in a table.                |
@@ -136,7 +136,7 @@ ___
 <details open>
 <summary>expand/collpase</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `filter`                     | Defines effects (like blur and saturation) to an element (often used with images).            |
@@ -174,7 +174,7 @@ ___
 <details open>
 <summary>expand/collpase</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `gap`                        | A shorthand property for `row-gap` and `column-gap`.                                          |
@@ -202,7 +202,7 @@ ___
 <details open>
 <summary>expand/collpase</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `height`                     | Sets the height of an element.                                                                |
@@ -213,7 +213,7 @@ ___
 <details open>
 <summary>expand/collpase</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `image-rendering`            | Sets the scaling algorithm used to resize images.                                             |
@@ -226,7 +226,7 @@ ___
 <details open>
 <summary>expand/collpase</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `justify-content`            | Aligns the flexible container's items when the items do not use all available space.          |
@@ -238,7 +238,7 @@ ___
 <details open>
 <summary>expand/collpase</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `keyframes`                  | Specifies the keyframes for an animation. Used with `@keyframes` rule to define animation sequences. |
@@ -248,7 +248,7 @@ ___
 <details open>
 <summary>expand/collpase</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `left`                       | Sets the left position of a positioned element.                                               |
@@ -265,7 +265,7 @@ ___
 <details open>
 <summary>expand/collpase</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `margin`                     | A shorthand property for the margin properties.                                               |
@@ -301,7 +301,7 @@ ___
 <details open>
 <summary>expand/collpase</summary>
 
-[Back to Site Map](<#site-map>)  
+[Back to Site Map](<#index>)  
 Not existed
 </details>
 
@@ -309,7 +309,7 @@ Not existed
 <details open>
 <summary>expand/collpase</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `object-fit`                 | Specifies how the content of a replaced element should be resized to fit its container.       |
@@ -333,7 +333,7 @@ Not existed
 <details open>
 <summary>expand/collpase</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `padding`                    | A shorthand property for all the padding properties.                                          |
@@ -364,7 +364,7 @@ Not existed
 <details open>
 <summary>expand/collpase</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `quotes`                     | Sets the type of quotation marks for embedded quotations.                                     |
@@ -374,7 +374,7 @@ Not existed
 <details open>
 <summary>expand/collapse</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `right`                      | Sets the right position of a positioned element.                                              |
@@ -388,7 +388,7 @@ Not existed
 <details open>
 <summary>expand/collapse</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `scroll-behavior`            | Specifies the scrolling behavior for a scrolling box when the user navigates.                 |
@@ -426,7 +426,7 @@ Not existed
 <details open>
 <summary>expand/collapse</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `table-layout`               | Specifies the layout algorithm to be used for the table.                                      |
@@ -475,7 +475,7 @@ Not existed
 <details open>
 <summary>expand/collapse</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `vertical-align`             | Sets the vertical alignment of an inline or table-cell element.                               |
@@ -487,7 +487,7 @@ Not existed
 <details open>
 <summary>expand/collapse</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | CSS Property                 | Description                                                                                   |
 |------------------------------|-----------------------------------------------------------------------------------------------|
 | `white-space`                | Controls how white space inside an element is handled.                                        |
@@ -503,7 +503,7 @@ Not existed
 <details open>
 <summary>expand/collapse</summary>
 
-[Back to Site Map](<#site-map>)  
+[Back to Site Map](<#index>)  
 Not existed
 </details>
 
@@ -511,7 +511,7 @@ Not existed
 <details open>
 <summary>expand/collapse</summary>
 
-[Back to Site Map](<#site-map>)  
+[Back to Site Map](<#index>)  
 Not existed
 </details>
 
@@ -519,7 +519,7 @@ Not existed
 <details open>
 <summary>expand/collapse</summary>
 
-[Back to Site Map](<#site-map>)
+[Back to Site Map](<#index>)
 | Property  | Description                                |
 |-----------|--------------------------------------------|
 | `z-index` | Specifies the stack order of an element.   |
