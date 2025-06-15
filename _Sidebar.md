@@ -5,9 +5,9 @@ ___
 ### Getting Start
 - Understanding basic website structures
   - Understanding **`HTML` properties**
-    |[**Get start**](<https://github.com/JSarthurliao/jsliao2363/wiki/HTML-Properties#css-properties>)|
+    |[**Get start**](<#css-properties>)|
     |:-----:|
   - Understanding **`CSS` properties**
-    |[**Get start**](<https://github.com/JSarthurliao/jsliao2363/wiki/CSS-Properties#css-properties>)|
+    |[**Get start**](<#css-properties>)|
     |:-----:|
   - Understanding **`JavaScript` properties**
