@@ -1,5 +1,5 @@
 ### Home Page
-|[**Home**](<https://github.com/JSarthurliao/jsarthurliao.github.io/wiki>)|
+|[**Via**](<https://github.com/JSarthurliao/jsarthurliao.github.io/wiki>)|
 |:-----:|
 ___
 ### Getting Start
